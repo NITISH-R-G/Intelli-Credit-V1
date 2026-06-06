@@ -18,3 +18,27 @@ View your app in AI Studio: https://ai.studio/apps/34d25ed0-1e76-43bd-8aad-51f1a
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Auto-Generated Architecture Summary
+
+### Technology Stack
+- React
+- Express
+- Vite
+- Tailwind CSS
+- Google Gen AI SDK
+
+### Architecture Diagram
+```mermaid
+graph TD
+  A[Frontend Vite/React] --> B[Backend Server Express]
+  B --> C[Gemini AI]
+```
+
+### Scripts
+- `dev`: tsx server.ts
+- `build`: vite build
+- `start`: node --experimental-strip-types server.ts
+- `preview`: vite preview
+- `clean`: rm -rf dist
+- `lint`: tsc --noEmit
