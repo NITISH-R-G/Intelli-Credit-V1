@@ -1,0 +1,92 @@
+{
+  "project": "react-example",
+  "version": "0.0.0",
+  "frameworks": [
+    "React",
+    "Express",
+    "Vite",
+    "Tailwind CSS",
+    "Google Gen AI SDK"
+  ],
+  "dependencies": [
+    "@google/genai",
+    "@tailwindcss/typography",
+    "@tailwindcss/vite",
+    "@vitejs/plugin-react",
+    "clsx",
+    "dotenv",
+    "express",
+    "html-to-image",
+    "html2canvas",
+    "jspdf",
+    "lucide-react",
+    "motion",
+    "multer",
+    "pdf-parse",
+    "react",
+    "react-dom",
+    "react-dropzone",
+    "react-markdown",
+    "recharts",
+    "tailwind-merge",
+    "vite"
+  ],
+  "devDependencies": [
+    "@types/express",
+    "@types/multer",
+    "@types/node",
+    "@types/pdf-parse",
+    "autoprefixer",
+    "tailwindcss",
+    "tsx",
+    "typescript",
+    "vite"
+  ],
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build",
+    "start": "node --experimental-strip-types server.ts",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit"
+  },
+  "filesCount": 25,
+  "sourceFilesCount": 14,
+  "directoryStructure": {
+    ".env.example": "file",
+    ".github": {
+      "scripts": {
+        "analyze-architecture.ts": "file",
+        "generate-docs.ts": "file",
+        "pr-reviewer.ts": "file"
+      },
+      "workflows": {
+        "ai-pr-reviewer.yml": "file",
+        "auto-docs.yml": "file",
+        "ci.yml": "file"
+      }
+    },
+    ".gitignore": "file",
+    "README.md": "file",
+    "index.html": "file",
+    "metadata.json": "file",
+    "package-lock.json": "file",
+    "package.json": "file",
+    "server.ts": "file",
+    "src": {
+      "App.tsx": "file",
+      "constants.ts": "file",
+      "index.css": "file",
+      "lib": {
+        "utils.ts": "file"
+      },
+      "main.tsx": "file",
+      "types.ts": "file",
+      "vite-env.d.ts": "file"
+    },
+    "test-pdf.ts": "file",
+    "test-pdf2.ts": "file",
+    "tsconfig.json": "file",
+    "vite.config.ts": "file"
+  }
+}
